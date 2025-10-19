@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    color: #fff;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+::selection {
+    background-color: #95C11E;
+}
+
+.navBar {
+    height: 140px;
+    width: 100%;
+    display: flex;
+    position: fixed;
+    background-color: transparent;
+    backdrop-filter: blur(5px);
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 120px;
+    z-index: 98;
+}
+
+.navBar .nav-links img {
+    height: 100%;
+    width: 100px;
+    margin-left: 20px;
+    margin-top: 10px;
+    object-fit: contain;
+}
+
+.navBar .nav-links ul {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+}
+
+.navBar .nav-links ul a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px;
+    text-transform: uppercase;
+    font-family: sans-serif;
+}
+
+.navBar .buttons button {
+    border: none;
+    border: 3px solid #95C11E;
+    border-radius: 25px;
+    background-color: #000;
+    padding: 14px 30px;
+    font-size: 16px;
+    text-transform: uppercase;
+    color: #fff;
+    margin-left: 5px;
+    outline: none;
+    cursor: pointer;
+}
+
+.cursor {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    background-color: #95C11E;
+}
+
+.cursor-blur {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    background-color: #95C11E;
+    filter: blur(200px);
+}
+
+video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: fixed;
+    z-index: -1;
+}
+
+.main {
+    position: relative;
+    background-color: #00000034;
+}
+
+.part1 {
+    text-align: center;
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.part1 .main-heading {
+    font-size: 140px;
+    font-weight: 900;
+    position: relative;
+}
+
+.part1 .main-heading::before {
+    content: 'Eat. Drink. Play.';
+    position: absolute;
+    color: #000;
+    top: -6px;
+    left: -6px;
+    -webkit-text-stroke: 2px #95C11E;
+    z-index: -1;
+}
+
+.part1 .sub-heading {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.part1 .para {
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 20px;
+    width: 40%;
+}
+
+.part2 {
+    height: 100vh;
+    width: 100%;
+}
+
+.part2 .scroller {
+    overflow: auto hidden;
+    white-space: nowrap;
+    position: relative;
+    z-index: 10;
+    &::-webkit-scrollbar{
+        display: none;
+    }
+}
+
+.scroller .scroller1 {
+    white-space: nowrap;
+    display: inline-block;
+    position: relative;
+    z-index: 90;
+    animation: scrolltext 40s infinite;
+}
+
+.scroller .scroller1 h4 {
+    display: inline-block;
+    font-size: 140px;
+    transition: all linear 0.4s;
+    font-weight: 800;
+    font-family: sans-serif;
+    margin-right: 10px;
+    text-transform: uppercase;
+    -webkit-text-stroke: 2px #fff;
+    color: #000;
+    &:hover{
+        color: #95C11E;
+        -webkit-text-stroke: 2px #95C11E;
+    }
+}
+
+@keyframes scrolltext {
+    from{
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+.about-us{
+    display:flex;
+    justify-content: space-between;
+    height: 40vh;
+    padding: 0 50px;
+    position: relative;
+    width: 100%;
+    align-items: center;
+}
+.about-us-content{
+    width: 55%;
+    margin: 0 auto;
+    text-align: center;
+}
+.about-us img{
+    height: 200px;
+    width: 200px;
+    border-radius: 16px;
+    object-fit: cover;
+} 
+.about-us-content h1{
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.about-us-content h3{
+    font-size: 22px;
+    line-height: 2;
+    font-weight: 400;
+    margin-bottom: 50px;
+}
+.about-us-content p{
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}

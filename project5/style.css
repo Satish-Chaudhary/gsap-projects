@@ -1,0 +1,277 @@
+@font-face {
+    font-family: china;
+    src: url('./3856NeueMachina.woff2');
+}
+
+/***** Default Css *****/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: china;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+/***** End Default Css *****/
+
+/***** NavBar *****/
+
+.container {
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 70px;
+}
+
+.navbar .logo {
+    font-size: 40px;
+    text-transform: capitalize;
+}
+
+.navbar .logo i {
+    font-size: 50px;
+    margin-right: 10px;
+    display: inline-block;
+    rotate: 45deg;
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    list-style: none;
+    text-transform: capitalize;
+}
+
+.navbar .nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+}
+
+.navbar .nav-links .btn {
+    padding: 10px 20px;
+    border: 2px solid grey;
+    font-weight: 600;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #000;
+    font-size: 18px;
+    text-transform: capitalize;
+    /* transition: all 0.5s; */
+    cursor: pointer;
+
+
+}
+
+/***** End NavBar *****/
+
+/***** Main Part *****/
+
+.main-part {
+    /* background-color:lightblue; */
+    padding: 50px 70px;
+    height: 80%;
+    display: flex;
+    width: 100%;
+}
+
+.main-part1 {
+    height: 100%;
+    width: 40%;
+}
+
+.main-part2 {
+    height: 100%;
+    position: relative;
+    width: 60%;
+}
+
+.main-part .main-part1 h1 {
+    font-size: 70px;
+    padding-bottom: 40px;
+    font-family: china;
+}
+
+.main-part .main-part1 p {
+    font-size: 18px;
+    padding-bottom: 30px;
+    line-height: 1.5;
+    color: #333;
+    width: 95%;
+}
+
+.main-part .main-part1 .btn {
+    padding: 20px 40px;
+    border: none;
+    /* font-weight: 600; */
+    border-radius: 8px;
+    background-color: #000;
+    color: #fff;
+    font-size: 16px;
+    text-transform: capitalize;
+    transition: all 0.5s;
+
+    &:hover {
+        background-color: #B9FF66;
+        color: #000;
+        scale: 1.1;
+    }
+}
+
+.main-part .main-part2 img {
+    height: 100%;
+    position: absolute;
+    right: 0;
+}
+
+.imageBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 70px;
+}
+
+.imageBar img {
+    height: 80px;
+}
+
+/***** End Main Part *****/
+
+/***** Container2 *****/
+
+.container2 .services {
+    padding: 70px 120px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+}
+
+.container2 .services h1 {
+    background-color: #B9FF66;
+    margin-right: 20px;
+    padding: 5px 10px;
+    font-family: china;
+    border-radius: 8px;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.container2 .services p {
+    width: 60%;
+    font-size: 20px;
+    font-weight: 500;
+    /* line-height: 1.5; */
+}
+
+/***** End Container2 *****/
+
+/***** Cards Section *****/
+
+.cards-section {
+    height: 90%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 40px 120px;
+}
+
+
+.cards-section .cards {
+    flex-shrink: 0;
+    padding: 50px;
+    height: 400px;
+    width: 46%;
+    border: 3px solid #000;
+    border-radius: 20px;
+    margin-bottom: 60px;
+    box-shadow: 0 15px 0 #000;
+    position: relative;
+    display: flex;
+}
+
+.cards-section .cards .card-part1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-direction: column;
+    height: 100%;
+    width: 50%;
+}
+
+.cards-section .cards .card-part2 {
+    height: 100%;
+    width: 50%;
+}
+
+.cards-section .cards .card-part2 img {
+    height: 100%;
+
+}
+
+.cards-section .cards .card-part1 h2 {
+    font-size: 35px;
+    font-weight: 600;
+    border-radius: 10px;
+    /* background-color: #B9FF66; */
+    padding: 5px 10px;
+    width: 90%;
+}
+
+.cards-section .cards i {
+    /* background-color: #000; */
+    font-size: 30px;
+    border-radius: 50%;
+    /* color: #fff; */
+    transition: all 0.5s;
+
+    &:hover {
+        background-color: #B9FF66;
+        color: #000;
+        cursor: pointer;
+        scale: 1.2;
+    }
+}
+
+.cards-section .cards .card-part1 p {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    gap: 16px;
+}
+.black{
+    background-color: #000;
+    color: #fff;
+}
+
+.black h2,i{
+    background-color: #fff;
+    color: #000;
+}
+.white h2{
+    background-color: #B9FF66;
+    color: #000;
+}
+.white i{
+    background-color: #000;
+    color: #fff;
+}
+
+
+/***** End Cards Section *****/

@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+    font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    background-color: #ffffffd5;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar {
+    height: 140px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    position: fixed;
+    top: 0;
+}
+
+.navbar>.logo {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.nav-btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: capitalize;
+}
+
+.nav-btns a {
+    text-decoration: none;
+    font-size: 24px;
+    padding: 0 36px;
+}
+
+.nav-btns a:nth-last-child(1) {
+    background-color: transparent;
+    padding: 12px 40px;
+    position: relative;
+    border-radius: 22px;
+    overflow: hidden;
+    font-weight: 100;
+    border: 2px solid grey;
+    text-transform: capitalize;
+}
+
+.nav-btns a:nth-last-child(1) h5 {
+    font-weight: 100;
+    position: relative;
+    z-index: 99;
+}
+
+.nav-btns a:nth-last-child(1) .green {
+    height: 100%;
+    width: 100%;
+    background-color: springgreen;
+    position: absolute;
+    top: 0;
+    transition: left 0.4s;
+    left: -100%;
+
+}
+
+.nav-btns a:nth-last-child(1):hover .green {
+    left: 0;
+    cursor: pointer;
+}
+.main>h1{
+    font-size: 4.5vw;
+    font-weight: 100;
+    text-transform: capitalize;
+    position: relative;
+    width: 40%;
+    text-align: center;
+}
+.main>h1::after{
+    content: "";
+    position: absolute;
+    width: 40%;
+    height: 16px;
+    bottom: -5%;
+    left: 50%;
+    transform: translate(-50%,0%);
+    background-image: url('https://thisisdigital.co.uk/dist/images/underline-green.svg'); 
+
+}
